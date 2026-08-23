@@ -17,6 +17,13 @@ collateral exists to support it.
 | [marketing-vs-contract.md](./marketing-vs-contract.md) | Where the marketing and the contract diverge, and how to present the program accurately |
 | [marketing-collateral.md](./marketing-collateral.md) | Index of agent-facing and seller-facing collateral, with Drive file IDs and video URLs |
 | [open-items.md](./open-items.md) | What still needs to be supplied or confirmed |
+| [verification-2026-08.md](./verification-2026-08.md) | Re-verification of all source material against current public sources (Aug 2026) — what changed, what held, what's unresolved |
+
+> ⚠️ **Sources are Jan–Sep 2025. Re-verified 23 Aug 2026 — terms have moved.**
+> The upfront advance is now advertised as **up to 85%** (not 60–80%), and a
+> **per-30-day carrying fee** appears to persist despite marketing describing "one
+> program fee." Read [verification-2026-08.md](./verification-2026-08.md) before
+> quoting anything here to a seller.
 
 **If you are preparing to present Cash Offer+ to a seller, read
 [marketing-vs-contract.md](./marketing-vs-contract.md) first.** Several benefit claims in

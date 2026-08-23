@@ -3,6 +3,12 @@
 Where the Cash Offer+ marketing summary differs from, or leaves out, what the
 Purchase and Sale Agreement (form v01.25) actually says.
 
+> ⚠️ **Re-verified 23 Aug 2026.** Current public marketing now says **up to 85%** upfront
+> and describes **"one program fee … never a moving target"** — while third-party data
+> indicates the per-30-day carrying fee still exists. Public complaints about Zoom Casa
+> cite "hidden fees in the fine print," independently corroborating the gap this document
+> identified. See [verification-2026-08.md](./verification-2026-08.md).
+
 This is not a claim that the marketing is wrong. It is a working list of the places an
 agent should be precise when presenting the program, because the contract is what the
 seller signs. Sources: the program summary circulated to agents, the **Cash Offer+ FAQs**
